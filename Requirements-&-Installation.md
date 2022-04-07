@@ -2,6 +2,7 @@
 * PHP => 8.0.2
 * Composer 
 * PostgreSQL
+* Symfony CLI `brew install symfony-cli/tap/symfony-cli` pour mac OS ou `scoop install symfony-cli` sur Windows avec Scoop
 
 # Installation
 1. Récuperer le git 
