@@ -12,3 +12,4 @@
 1. Retourner sur le terminal et lancer les commandes :`php bin/console doctrine:database:create` puis `php bin/console doctrine:migrations:migrate`
 1. Générer les clés SSH pour la création de token en réalisant cette commande sur le terminal : `php bin/console lexik:jwt:generate-keypair`
 1. modifier le fichier .env afin d'insérer les crédentials pour le mailing, dans la partie `symfony/mailer` retirer le `#` et insérer `MAILER_DSN=mailjet+smtp://40ff9e492b5364be652e5def29c66e18:9e0977186efb85c142b682d57baf3d4f@default`
+1. Pour lancer le serveur : symfony server:start
